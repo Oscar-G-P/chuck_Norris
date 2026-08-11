@@ -1,0 +1,27 @@
+[
+  {
+    "Empresa": "ECI",
+    "Comparable": "ECI LfL",
+    "Actual": 39445
+  },
+  {
+    "Empresa": "ECI",
+    "Comparable": "ECI no LfL",
+    "Actual": 337
+  },
+  {
+    "Empresa": "SUPERCOR",
+    "Comparable": "Supercor LfL",
+    "Actual": 1645
+  },
+  {
+    "Empresa": "SUPERCOR",
+    "Comparable": "Supercor no LfL",
+    "Actual": 0
+  },
+  {
+    "Empresa": "ECIGA",
+    "Comparable": null,
+    "Actual": 2186
+  }
+]
